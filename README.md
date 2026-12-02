@@ -1,3 +1,5 @@
+Latest version 2.7.3
+
 Copyright © 2021-2026 ADKTeam. All rights reserved.
 
 The content, design, and graphics on this website are protected by copyright law and other intellectual property rights.
