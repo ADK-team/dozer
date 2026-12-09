@@ -1,4 +1,4 @@
-Latest version 2.7.7
+Latest version 2.7.8
 
 Copyright © 2021-2026 ADKTeam. All rights reserved.
 
